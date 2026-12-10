@@ -1,0 +1,245 @@
+---
+---
+
+/*
+ * This file controls what is imported from /_sass
+ *
+ * Note that the files are processed in the order they are imported, so they are partly
+   sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
+ */
+
+@import
+    "vendor/breakpoint/breakpoint",
+
+    "themes",
+    "theme/{{ site.site_theme | default: 'default' | append: '_light' }}",
+    "theme/{{ site.site_theme | default: 'default' | append: '_dark' }}",
+
+    "include/mixins",
+    "vendor/susy/susy",
+
+    "layout/reset",
+    "layout/base",
+
+    "include/utilities",
+    "layout/tables",
+    "layout/buttons",
+    "layout/notices",
+    "layout/masthead",
+    "layout/navigation",
+    "layout/footer",
+    "syntax",
+
+    "layout/forms",
+
+    "layout/page",
+    "layout/archive",
+    "layout/sidebar",
+    "layout/json_cv";
+
+.page__title,
+.archive__subtitle {
+  color: #1683e8;
+}
+
+/* Align About Me with standard site pages */
+.about-page .about-hero {
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+  padding: 0 0 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.about-page .about-hero h1 {
+  font-size: 2em;
+  margin-bottom: .35rem;
+}
+
+.about-page .about-section h2 {
+  color: #303236;
+  font-size: 1.25em;
+  border-bottom: 0;
+  padding-bottom: 0;
+  margin-bottom: .85rem;
+}
+
+/* Author profile */
+.author__avatar,
+.author__content--centered {
+  width: 100%;
+  text-align: center;
+}
+
+.author__content--centered .author__name {
+  margin: .9rem 0 .8rem;
+  font-size: 1.25em;
+  line-height: 1.3;
+  white-space: normal;
+  text-wrap: balance;
+}
+
+.author__role {
+  margin: 0 0 .8rem;
+  color: #1683e8;
+  font-family: "Roboto Condensed", "Arial Narrow", $sans-serif;
+  font-size: 1.12em;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.author__affiliation {
+  display: block;
+  width: 100%;
+  margin: 0;
+  color: inherit;
+  font-size: .9em;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.author__affiliation--last {
+  margin-bottom: .8rem;
+}
+
+.sidebar .author__content--centered .author__affiliation {
+  color: inherit;
+  font-size: 0.66em;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  white-space: normal;
+  text-wrap: balance;
+}
+
+.author__content--centered .author__pronouns {
+  margin: 0 0 .8rem;
+  color: #6b7280;
+  font-size: 0.64em;
+  font-weight: 400;
+  text-align: center;
+}
+
+.author__email {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 1rem 0 !important;
+  padding: .8rem 0 !important;
+  border-top: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: .9em;
+  line-height: 1.6;
+  text-align: left;
+  white-space: normal !important;
+  overflow-wrap: anywhere;
+}
+
+.author__email a {
+  display: inline;
+}
+
+/* Author sidebar: move with the page */
+@media (min-width: 64em) {
+  #main {
+    position: relative;
+  }
+
+  .sidebar.sticky {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0;
+    float: none !important;
+    width: 200px;
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .page,
+  .archive {
+    width: calc(100% - 225px);
+  }
+}
+
+/* Justify body text on all pages */
+.page__content p,
+.page__content li,
+.archive p,
+.archive li {
+  text-align: justify;
+  hyphens: auto;
+}
+
+/* Same page title size and title-to-first-heading gap on every page */
+.page__title:empty { display:none; }
+.page__title,
+.home-welcome,
+.about-page .about-hero h1 {
+  font-size: 1.8rem !important;
+  font-weight: 700 !important;
+  line-height: 1.15 !important;
+}
+.page__title,
+.about-page .about-hero h1 { margin: 0 !important; }
+.about-page .about-hero { padding: 0 0 1.25rem !important; margin: 0 0 2.4rem !important; }
+.about-page .about-hero + .about-layout .about-section > h2:first-child { margin-top: 0 !important; }
+.archive .ri-head { margin-top: 3.65rem !important; }
+.archive .cv-wrap > .cv-h:first-child { margin-top: 3.65rem !important; }
+
+/* Center the profile photo */
+.sidebar .author__avatar img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Email and profile links: slightly smaller, in line with the affiliation */
+.sidebar .author__urls li {
+  font-size: 0.68em;
+}
+
+/* Compact footer */
+.page__footer {
+  margin-top: 2em;
+}
+
+.page__footer footer {
+  margin-top: .5em;
+  padding-bottom: .5em;
+}
+
+.page__footer-follow li {
+  padding-top: 2px;
+  padding-bottom: 2px;
+  font-size: $type-size-7;
+}
+
+.page__footer-copyright {
+  font-size: $type-size-8;
+}
+
+/* Below desktop width: stack photo, text and Follow button, all centered */
+@media (max-width: 924px) {
+  .sidebar .author__avatar,
+  .sidebar .author__content,
+  .sidebar .author__urls-wrapper {
+    display: block;
+    width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+    text-align: center;
+  }
+
+  .sidebar .author__avatar img {
+    max-width: 140px;
+  }
+
+  .sidebar .author__urls-wrapper {
+    margin-top: .4rem;
+  }
+
+  .sidebar .author__urls {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    text-align: left;
+  }
+}

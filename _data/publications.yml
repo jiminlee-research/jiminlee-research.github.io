@@ -1,0 +1,108 @@
+# Research page publication list (newest first within each type).
+# type: journal | presentation | wip
+# selected: true -> shown under "Selected"
+# image: optional thumbnail path (e.g. /images/pubs/xxx.png). Without it, a journal-name tile is shown.
+
+- type: journal
+  title: "Gender differences in attitudes towards drug use among South Korean college students: A latent class analysis"
+  role: "Co-Researcher | Ewha Womans University"
+  image: /images/pubs/drug-attitudes-lca.jpg
+  authors: ["Lee, S.", "Chun, J.", "Lee, J."]
+  venue: "Journal of Drug Issues"
+  short: "J Drug Issues"
+  year: 2026
+  selected: true
+  links:
+    - label: Full Text
+      url: https://doi.org/10.1177/00220426261475115
+
+- type: journal
+  title: "Game-based digital interventions for enhancing positive development and addressing substance use in adolescents: A systematic review"
+  role: "Co-Researcher | Ewha Womans University"
+  image: /images/pubs/game-based-sr.jpg
+  authors: ["Lee, S.", "Kim, J.", "Bockhold, S.", "Lee, J.", "Chun, J.", "Yu, M."]
+  venue: "Children, 11(12), Article 1554"
+  short: "Children"
+  year: 2024
+  selected: true
+  links:
+    - label: Full Text
+      url: https://doi.org/10.3390/children11121554
+
+- type: journal
+  title: "Effect of coping strategies for family conflict on social isolation of young adults: Focusing on mediated effect of self-esteem"
+  role: "Lead Researcher | Ewha Womans University"
+  image: /images/pubs/family-conflict-isolation-v3.jpg
+  authors: ["Lee, J.", "Kim, J."]
+  venue: "Social Work Practice & Research, 21(3), 123–151"
+  short: "SWPR"
+  year: 2024
+  note: "In Korean"
+  selected: true
+  links:
+    - label: Full Text
+      url: https://doi.org/10.38082/SWPR.2024.21.03.123
+
+- type: journal
+  title: "Toward a life course grounded in crip time: An essay on social policy principles for persons with developmental disabilities experiencing premature aging"
+  role: "Co-Researcher | Seoul National University"
+  authors: ["Ryu, H.", "Lee, J.", "Kang, M.", "Kim, S."]
+  venue: "Korean Social Policy"
+  short: "Korean Soc Policy"
+  year: "In press"
+  note: "In Korean"
+  selected: true
+
+- type: presentation
+  title: "A global systematic review of digital game-based strategies targeting adolescent substance use"
+  role: "Co-Researcher | Ewha Womans University"
+  image: /images/pubs/sswr-game-poster-v2.jpg
+  image_size: match
+  authors: ["Lee, S.*", "Kim, J.", "Bockhold, S.", "Lee, J.", "Chun, J.", "Yu, M."]
+  venue: "Society for Social Work and Research (SSWR), Washington, DC"
+  short: "SSWR"
+  year: "Jan 2026"
+
+- type: presentation
+  title: "Latent class analysis of attitudes towards drug use and well-being among South Korean young adults"
+  role: "Co-Researcher | Ewha Womans University"
+  image: /images/pubs/eph-lisbon-presenting-v6.jpg
+  image_size: small
+  authors: ["Lee, S.", "Chun, J.", "Lee, J.*"]
+  venue: "European Public Health Conference (EPH), Lisbon, Portugal"
+  short: "EPH"
+  year: "Nov 2024"
+  note: "Abstract published in European Journal of Public Health, 34(Suppl 3)"
+  links:
+    - label: Abstract
+      url: https://doi.org/10.1093/eurpub/ckae144.2244
+- type: wip
+  title: "Mental health service use among sexual and gender minority young adults in South Korea: Barriers and facilitators"
+  role: "Independent Researcher"
+  authors: ["Lee, J."]
+  short: "In progress"
+
+- type: wip
+  title: "Premature aging among persons with developmental disabilities: A qualitative meta-synthesis of experiences and support needs"
+  role: "Co-Researcher | Seoul National University"
+  authors: ["Ryu, H.", "Kang, M.", "Lee, J.", "Kim, S."]
+  short: "In progress"
+  note: "In Korean"
+
+- type: wip
+  title: "Beyond employment: Retirement support for adults aging with developmental disabilities in Korea"
+  role: "Co-Researcher | Seoul National University"
+  authors: ["Kang, M.", "Ryu, H.", "Lee, J.", "Kim, S."]
+  short: "In progress"
+  note: "In Korean"
+
+- type: project
+  title: "Development of a survey instrument on healthcare utilization among people with developmental disabilities"
+  role: "Research Associate | Seoul National University"
+
+- type: report
+  title: "Evaluation of social initiatives focused on the growth and independence of protected children in out-of-home care"
+  role: "Research Assistant | Ewha Womans University"
+  venue: "Kyobo Life & ChildFund Korea"
+  year: "2025"
+  note: "In Korean"
